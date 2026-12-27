@@ -1,16 +1,17 @@
-## Hi there 👋
+# Aleksey Bobylev
 
-<!--
-**alekseybobylev-sys/alekseybobylev-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Quality professional with 18 years in oil and gas manufacturing quality.
 
-Here are some ideas to get you started:
+- Data book team lead at SLB: NCR tracking, supplier on-time delivery, vendor quality scoring, and supplier audits.
+- Failure analysis on motors and failed equipment at TH Hill.
+- Completing the AI for Business program at Developers Institute. Capstone: Documentation Release, an AI-assisted process for approving supplier data books.
+- Co-founder and automation specialist at Ellovate Consulting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Portfolio: https://career-portfolio.apps.grok.bot
+
+
+
+
+
+
+
