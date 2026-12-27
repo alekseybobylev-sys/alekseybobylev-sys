@@ -8,10 +8,3 @@ Quality professional with 18 years in oil and gas manufacturing quality.
 - Co-founder and automation specialist at Ellovate Consulting.
 
 Portfolio: https://career-portfolio.apps.grok.bot
-
-
-
-
-
-
-
